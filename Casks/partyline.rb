@@ -126,25 +126,25 @@ cask "partyline" do
     end
   end
 
-  version "0.128.16"
+  version "0.128.17"
 
   on_macos do
     on_arm do
-      sha256 "47309d629d66d11cea31cb106e7718a1759654ce4734dd2ad04c6c5df9e1a546"
+      sha256 "50af96d07879746a2a3ebabe1738a1710612bf534d8d4a0742b9114ce37d6ff5"
       url "https://github.com/partyline-sh/cli/releases/download/v#{version}/partyline_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "796bd28860ab2808100a380d3c43d88a9467305302163d47c42cdbce90d1bc7c"
+      sha256 "1ea7ff913cb28a0b551c6a432f3004e8f70eb489eee17ab6389004e4c0d908ae"
       url "https://github.com/partyline-sh/cli/releases/download/v#{version}/partyline_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "82c14a59ab15dc8e20424505a3fcfd682773f45c79a6259a6f755753cdc45ac7"
+      sha256 "60c8bd815241384ba240a2787781aabe719fab2c1a76b67f9881fcdb23ebf514"
       url "https://github.com/partyline-sh/cli/releases/download/v#{version}/partyline_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c695c3074bb22dd943b6ca462b4f1feddafdba24c8805f24a0ca7631adcc336e"
+      sha256 "ec6fab3978caab62cb0e15642888a8aa8f12b4d5f5dc6d1921d9c7723bfdc41c"
       url "https://github.com/partyline-sh/cli/releases/download/v#{version}/partyline_#{version}_linux_amd64.tar.gz"
     end
   end
