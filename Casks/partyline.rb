@@ -4,6 +4,7 @@ cask "partyline" do
   # The menu bar companion ships in the same archive; a cask installs only the binaries it
   # DECLARES, so without this line brew users get the CLI and no tray.
   binary "ptln-tray"
+  binary "ptln-show"
   manpage "partyline.1"
   manpage "ptln.1"
 
@@ -126,25 +127,25 @@ cask "partyline" do
     end
   end
 
-  version "0.128.41"
+  version "0.128.42"
 
   on_macos do
     on_arm do
-      sha256 "d70d10fa22837d9a8af531cefd1d0b955a96c2f64b4d722a282f4f35eb938d4b"
+      sha256 "40abc6ac9d453ed3958d42425d7be49a2d989289a75f9ce9830201f813fc8f9b"
       url "https://github.com/partyline-sh/cli/releases/download/v#{version}/partyline_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a57703b8cd3815f2a5720cbcd33378db0cb682c1b9172994b904c7dad91dd3d6"
+      sha256 "ed7779a62db47078ce599b01ae3f63f9daf5b89944f574ed591231f00810dd0e"
       url "https://github.com/partyline-sh/cli/releases/download/v#{version}/partyline_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1052282e19f07374d4d1f53cca6b680900ad53685a0c0c244bec869fcb6c84ae"
+      sha256 "99b25840134f608275e1cfebbe47ae97c323a7118de292193ec8823d5db3c854"
       url "https://github.com/partyline-sh/cli/releases/download/v#{version}/partyline_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2abd061af7935a1feb37c6a6a30af3dae9176b4026d3c8ec7dfbc3fa0e06c215"
+      sha256 "978b10f3e137a471ff02984fdc62266eb2ab665099cc110107d6392dda17caa6"
       url "https://github.com/partyline-sh/cli/releases/download/v#{version}/partyline_#{version}_linux_amd64.tar.gz"
     end
   end
